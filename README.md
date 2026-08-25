@@ -1,3 +1,5 @@
+
+
 <div id="top"></div>
 
 [![GitHub issues](https://img.shields.io/github/issues/SeifAbdElrhman/T-Motor-Controller)](https://gitHub.com/SeifAbdElrhman/T-Motor-Controller/issues/)
@@ -125,7 +127,7 @@ Now you can run the client.py file on your client machine (this machine doesn't 
 ```sh
 streamlit run client.py
 ```
-if your terminal is open on the full project folder please provide the path as "./src/Clien\ side/client.py".
+if your terminal is open on the full project folder please provide the path as "./src/Client\ side/client.py".
 if you have a different directory structure provide your own path to the client.py file.
 
 <p align="right">(<a href="#top">back to top</a>)</p>
@@ -150,7 +152,6 @@ https://user-images.githubusercontent.com/22743949/136715125-22eae7b2-9dc8-4ed4-
 
 
 https://user-images.githubusercontent.com/22743949/136715398-778455e6-81c3-4042-b312-12342125113a.mp4
-
 
 
 
